@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>TecniPalma - Servicio Técnico y Reparación de Calderas</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0d7ff2",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased font-display overflow-x-hidden">
+    <!-- Top Navigation Bar -->
+    <header
+        class="sticky top-0 z-50 w-full border-b border-[#e7edf4] dark:border-slate-800 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center gap-2 hover:opacity-80 transition-opacity">
+                    <span class="material-symbols-outlined text-primary text-3xl">local_fire_department</span>
+                    <span class="text-lg font-bold tracking-tight">CalderaExpert Palma</span>
+                </a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a class="text-sm font-medium hover:text-primary transition-colors"
+                        href="instalacion.html">Instalación</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="venta.html">Venta</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors"
+                        href="reparacion.html">Reparación</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors"
+                        href="contacto.html">Contacto</a>
+                </div>
+                <div class="flex items-center gap-3">
+                    <a href="tel:+34971000000"
+                        class="hidden sm:flex bg-primary text-white text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-lg items-center gap-2 hover:bg-blue-600 transition-colors">
+                        <span class="material-symbols-outlined text-sm">emergency_home</span>
+                        Urgencias 24/7
+                    </a>
+                    <a href="contacto.html"
+                        class="bg-[#e7edf4] dark:bg-slate-800 text-[#0d141c] dark:text-white text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+                        Cita Online
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="pb-24">
+        <!-- Hero Section -->
+        <section class="relative overflow-hidden bg-white dark:bg-background-dark pt-12 lg:pt-20 pb-16 lg:pb-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+                <div class="z-10">
+                    <div
+                        class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider mb-6">
+                        <span class="relative flex h-2 w-2">
+                            <span
+                                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+                        </span>
+                        Disponible 24 Horas en Palma
+                    </div>
+                    <h1
+                        class="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 dark:text-white leading-[1.1] mb-6">
+                        Servicio Técnico de Calderas en <span class="text-primary">Palma</span>
+                    </h1>
+                    <p class="text-lg text-slate-600 dark:text-slate-400 mb-8 max-w-xl">
+                        Especialistas en reparación y mantenimiento multimarca. Solucionamos cualquier avería en el
+                        mismo día con recambios originales.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <a href="tel:+34971000000"
+                                class="flex items-center justify-center gap-3 px-8 py-4 bg-primary text-white rounded-xl font-bold text-lg hover:shadow-lg hover:shadow-primary/30 transition-all">
+                                <span class="material-symbols-outlined">call</span>
+                                Urgencias 24h
+                            </a>
+                            <a href="#tarifas"
+                                class="flex items-center justify-center gap-3 px-8 py-4 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white rounded-xl font-bold text-lg hover:bg-slate-200 dark:hover:bg-slate-700 transition-all">
+                                Ver Tarifas
+                            </a>
+                        </div>
+                    </div>
+                    <div class="mt-10 flex items-center gap-4 text-slate-500 text-sm">
+                        <div class="flex -space-x-2">
+                            <div class="size-8 rounded-full border-2 border-white bg-slate-200"
+                                data-alt="Satisfied customer avatar 1"></div>
+                            <div class="size-8 rounded-full border-2 border-white bg-slate-300"
+                                data-alt="Satisfied customer avatar 2"></div>
+                            <div class="size-8 rounded-full border-2 border-white bg-slate-400"
+                                data-alt="Satisfied customer avatar 3"></div>
+                        </div>
+                        <span>Más de 500 intervenciones este mes</span>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl bg-slate-200"
+                        data-alt="Professional technician repairing a boiler unit"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB6EVtcHYh7Ob3aoSldb4_Xh8vPX6qXCWWg5SSrEXnSqsu1zBe1pBeDRrbEmTsDwrM8XMmud6QfeMCBQ2egBaAADVvaFaWNDEGqqdHy9LYP1Oy-Kg8FBYUvI0nbs99y4a6l1g7bpPIw6SIosO_wqaklCJXoJhsKjNUzSpox8DBeINH0oCluo4knTUlZI1xdHeVmWCe6lojNuJjPDPuVxtqZFmJ8MW1YYRDrqJmREqrEzRdnnytZfdWHdsJtnOqXy4p0HIYtQ1REG1I'); background-size: cover; background-position: center;">
+                    </div>
+                    <div
+                        class="absolute -bottom-6 -left-6 bg-white dark:bg-slate-800 p-6 rounded-xl shadow-xl max-w-[240px]">
+                        <div class="flex items-center gap-4 mb-2">
+                            <div class="size-10 rounded-full bg-green-100 flex items-center justify-center">
+                                <span class="material-symbols-outlined text-green-600">verified</span>
+                            </div>
+                            <span class="font-bold text-slate-900 dark:text-white">Técnicos Autorizados</span>
+                        </div>
+                        <p class="text-xs text-slate-500">Carné RITE oficial para toda la comunidad de Baleares.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Trust Points -->
+        <section class="bg-primary py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="flex items-center gap-4 text-white">
+                        <div class="size-14 rounded-full bg-white/20 flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-3xl">bolt</span>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">Reparación en el día</h3>
+                            <p class="text-white/80 text-sm">Asistencia inmediata en Palma y alrededores.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 text-white">
+                        <div class="size-14 rounded-full bg-white/20 flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-3xl">handyman</span>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">Piezas Originales</h3>
+                            <p class="text-white/80 text-sm">Solo utilizamos repuestos certificados de fábrica.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 text-white">
+                        <div class="size-14 rounded-full bg-white/20 flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-3xl">description</span>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">Garantía por escrito</h3>
+                            <p class="text-white/80 text-sm">Todas nuestras reparaciones están garantizadas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Common Issues Section -->
+        <section class="py-20 bg-background-light dark:bg-background-dark">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-4">Problemas Comunes que
+                        Solucionamos</h2>
+                    <p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">Identifica tu avería. Nuestros
+                        técnicos están preparados para diagnosticar y reparar cualquier fallo de inmediato.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Issue 1 -->
+                    <div
+                        class="group p-6 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-primary transition-all shadow-sm">
+                        <div
+                            class="size-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined">power_settings_new</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-2">La caldera no arranca</h3>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Revisión profunda del
+                            sistema de encendido, suministro de gas y placa electrónica.</p>
+                    </div>
+                    <!-- Issue 2 -->
+                    <div
+                        class="group p-6 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-primary transition-all shadow-sm">
+                        <div
+                            class="size-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined">opacity</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-2">Goteo de agua</h3>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Localización de fugas
+                            internas y sustitución de válvulas de seguridad o juntas deterioradas.</p>
+                    </div>
+                    <!-- Issue 3 -->
+                    <div
+                        class="group p-6 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-primary transition-all shadow-sm">
+                        <div
+                            class="size-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined">volume_up</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-2">Ruidos extraños</h3>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Limpieza integral de
+                            quemadores, ajuste de piezas móviles y purgado de circuitos.</p>
+                    </div>
+                    <!-- Issue 4 -->
+                    <div
+                        class="group p-6 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-primary transition-all shadow-sm">
+                        <div
+                            class="size-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined">monitor</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-2">Error en el display</h3>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Diagnóstico avanzado de
+                            códigos de error y reseteo de módulos de control electrónico.</p>
+                    </div>
+                    <!-- Issue 5 -->
+                    <div
+                        class="group p-6 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-primary transition-all shadow-sm">
+                        <div
+                            class="size-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined">speed</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-2">Falta de presión</h3>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Ajuste de vasos de
+                            expansión, comprobación de circuitos de calefacción y purgado.</p>
+                    </div>
+                    <!-- Issue 6 -->
+                    <div
+                        class="group p-6 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-primary transition-all shadow-sm">
+                        <div
+                            class="size-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined">warning</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-2">Olor a gas</h3>
+                        <p
+                            class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed text-red-600 dark:text-red-400 font-medium">
+                            Intervención de emergencia inmediata por seguridad técnica. Cerramos la fuga.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Maintenance Plans Section -->
+        <section class="py-20 bg-white dark:bg-background-dark" id="tarifas">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-4">Planes de Mantenimiento Anual
+                    </h2>
+                    <p class="text-slate-600 dark:text-slate-400">Evita averías costosas y cumple con la normativa
+                        vigente.</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <!-- Basic Plan -->
+                    <div
+                        class="flex flex-col p-8 bg-background-light dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
+                        <h3 class="text-xl font-bold mb-2">Mantenimiento Básico</h3>
+                        <div class="flex items-baseline gap-1 mb-6">
+                            <span class="text-4xl font-black text-slate-900 dark:text-white">89€</span>
+                            <span class="text-slate-500">/año</span>
+                        </div>
+                        <ul class="space-y-4 mb-8 flex-1">
+                            <li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+                                <span class="material-symbols-outlined text-green-500 text-lg">check_circle</span>
+                                Revisión Oficial ITE Obligatoria
+                            </li>
+                            <li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+                                <span class="material-symbols-outlined text-green-500 text-lg">check_circle</span>
+                                Limpieza de Quemadores
+                            </li>
+                            <li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+                                <span class="material-symbols-outlined text-green-500 text-lg">check_circle</span>
+                                Análisis de Combustión
+                            </li>
+                            <li class="flex items-center gap-3 text-sm text-slate-500 italic">
+                                <span class="material-symbols-outlined text-slate-300 text-lg">cancel</span>
+                                Piezas no incluidas
+                            </li>
+                        </ul>
+                        <a href="contacto.html"
+                            class="w-full py-3 px-6 bg-white dark:bg-slate-800 border-2 border-primary text-primary font-bold rounded-xl hover:bg-primary hover:text-white transition-all text-center block">
+                            Contratar Básico
+                        </a>
+                    </div>
+                    <!-- Plus Plan -->
+                    <div
+                        class="relative flex flex-col p-8 bg-white dark:bg-slate-800 rounded-2xl border-2 border-primary shadow-xl scale-105">
+                        <div
+                            class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-white px-4 py-1 rounded-full text-xs font-bold uppercase">
+                            Recomendado</div>
+                        <h3 class="text-xl font-bold mb-2">Mantenimiento Plus</h3>
+                        <div class="flex items-baseline gap-1 mb-6">
+                            <span class="text-4xl font-black text-slate-900 dark:text-white">149€</span>
+                            <span class="text-slate-500">/año</span>
+                        </div>
+                        <ul class="space-y-4 mb-8 flex-1">
+                            <li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+                                <span class="material-symbols-outlined text-green-500 text-lg">check_circle</span>
+                                Revisión Oficial ITE Obligatoria
+                            </li>
+                            <li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+                                <span class="material-symbols-outlined text-green-500 text-lg">check_circle</span>
+                                Limpieza e Inspección Total
+                            </li>
+                            <li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+                                <span class="material-symbols-outlined text-green-500 text-lg">check_circle</span>
+                                <strong class="text-primary font-bold">Piezas Originales Incluidas*</strong>
+                            </li>
+                            <li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+                                <span class="material-symbols-outlined text-green-500 text-lg">check_circle</span>
+                                Asistencia en menos de 24h
+                            </li>
+                            <li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+                                <span class="material-symbols-outlined text-green-500 text-lg">check_circle</span>
+                                Desplazamiento Gratuito
+                            </li>
+                        </ul>
+                        <a href="contacto.html"
+                            class="w-full py-3 px-6 bg-primary text-white font-bold rounded-xl hover:bg-primary/90 transition-all shadow-lg shadow-primary/20 text-center block">
+                            Contratar Plus
+                        </a>
+                    </div>
+                </div>
+                <p class="text-center text-xs text-slate-400 mt-12">* Consulte términos y condiciones de cobertura de
+                    piezas.</p>
+            </div>
+        </section>
+        <!-- Brands Support -->
+        <section
+            class="py-12 bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <p class="text-center text-sm font-bold text-slate-400 uppercase tracking-widest mb-8">Servicio Técnico
+                    Multimarca</p>
+                <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-50 grayscale">
+                    <span class="text-2xl font-black italic">VAILLANT</span>
+                    <span class="text-2xl font-black italic">JUNKERS</span>
+                    <span class="text-2xl font-black italic">ROCA</span>
+                    <span class="text-2xl font-black italic">SAUNIER DUVAL</span>
+                    <span class="text-2xl font-black italic">BAXI</span>
+                    <span class="text-2xl font-black italic">FERROLI</span>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Emergency CTA Floating Bar -->
+    <footer class="bg-white dark:bg-background-dark border-t border-[#e7edf4] dark:border-slate-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="col-span-1 md:col-span-2 space-y-4">
+                <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-primary text-2xl">local_fire_department</span>
+                    <span class="text-lg font-bold tracking-tight">CalderaExpert Palma</span>
+                </div>
+                <p class="text-sm text-[#49739c] dark:text-slate-400 max-w-sm">
+                    Líderes en servicios de calefacción en Mallorca. Calidad, rapidez y seguridad para tu hogar desde
+                    hace más de 15 años.
+                </p>
+                <div class="flex gap-4">
+                    <a class="text-[#49739c] hover:text-primary" href="#"><span
+                            class="material-symbols-outlined">social_leaderboard</span></a>
+                    <a class="text-[#49739c] hover:text-primary" href="#"><span
+                            class="material-symbols-outlined">share</span></a>
+                </div>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-bold">Servicios</h4>
+                <ul class="text-sm text-[#49739c] space-y-2">
+                    <li><a class="hover:text-primary" href="instalacion.html">Instalación de Calderas</a></li>
+                    <li><a class="hover:text-primary" href="reparacion.html">Servicio Técnico Urgente</a></li>
+                    <li><a class="hover:text-primary" href="#">Certificados de Gas</a></li>
+                    <li><a class="hover:text-primary" href="#">Aerotermia y Solar</a></li>
+                </ul>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-bold">Contacto</h4>
+                <ul class="text-sm text-[#49739c] space-y-2">
+                    <li class="flex items-center gap-2"><span
+                            class="material-symbols-outlined text-sm">location_on</span> Palma de Mallorca, CP 07001
+                    </li>
+                    <li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">phone</span> <a
+                            href="tel:+34971000000" class="hover:text-primary">971 000 000</a></li>
+                    <li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">mail</span> <a
+                            href="mailto:calderas@websimes.com" class="hover:text-primary">calderas@websimes.com</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div
+            class="max-w-7xl mx-auto px-4 mt-12 pt-8 border-t border-[#e7edf4] dark:border-slate-800 text-center text-xs text-[#49739c]">
+            © 2026 CalderaExpert Palma. Todos los derechos reservados. | <a class="hover:underline" href="#">Aviso
+                Legal</a> | <a class="hover:underline" href="#">Privacidad</a>
+        </div>
+    </footer>
+    <!-- Floating WhatsApp Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <a class="size-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform"
+            href="https://wa.me/34971000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <svg class="size-8" fill="currentColor" viewbox="0 0 24 24">
+                <path
+                    d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.284l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.768-5.764-5.768zm3.393 8.165c-.146.411-.724.752-1.001.8-.277.048-.62.083-1.841-.397-1.393-.548-2.288-1.956-2.358-2.049-.071-.093-.574-.761-.574-1.451 0-.69.362-1.03.493-1.171.13-.14.286-.175.381-.175s.19.001.274.005c.09.004.21-.034.329.254.122.296.421 1.026.457 1.098.036.072.06.155.012.253-.048.096-.072.155-.143.238-.072.083-.151.186-.216.248-.073.07-.15.146-.065.293.085.147.378.625.811 1.011.558.497 1.029.65 1.176.723.147.073.232.06.318-.04.086-.1.368-.429.467-.574.099-.146.198-.122.333-.072.135.05 1.802.85 1.838.868.036.018.06.027.143.167.083.14.083.811-.063 1.222z">
+                </path>
+            </svg>
+        </a>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contacto y Ubicación | Calderas Palma</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#097ff6",
+                        "whatsapp": "#25D366",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .material-symbols-outlined {
+            font-size: 24px;
+        }
+
+        .whatsapp-icon {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased font-display">
+    <header
+        class="sticky top-0 z-50 w-full border-b border-[#e7edf4] dark:border-slate-800 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center gap-2 hover:opacity-80 transition-opacity">
+                    <span class="material-symbols-outlined text-primary text-3xl">local_fire_department</span>
+                    <span class="text-lg font-bold tracking-tight">CalderaExpert Palma</span>
+                </a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a class="text-sm font-medium hover:text-primary transition-colors"
+                        href="instalacion.html">Instalación</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="venta.html">Venta</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors"
+                        href="reparacion.html">Reparación</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors"
+                        href="contacto.html">Contacto</a>
+                </div>
+                <div class="flex items-center gap-3">
+                    <a href="tel:+34971000000"
+                        class="hidden sm:flex bg-primary text-white text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-lg items-center gap-2 hover:bg-blue-600 transition-colors">
+                        <span class="material-symbols-outlined text-sm">emergency_home</span>
+                        Urgencias 24/7
+                    </a>
+                    <a href="contacto.html"
+                        class="bg-[#e7edf4] dark:bg-slate-800 text-[#0d141c] dark:text-white text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+                        Cita Online
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="max-w-7xl mx-auto px-4 py-12 sm:px-6 lg:px-8">
+        <div class="mb-12">
+            <h1 class="text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-4">Contacto y Ubicación
+            </h1>
+            <p class="text-lg text-slate-600 dark:text-slate-400 max-w-2xl">Estamos a tu disposición en Palma de
+                Mallorca. Contáctanos para instalaciones, mantenimientos o reparaciones urgentes de calderas.</p>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-20">
+            <div class="space-y-8">
+                <div>
+                    <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-6">Información de Contacto</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div
+                            class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col gap-4">
+                            <div
+                                class="w-12 h-12 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+                                <span class="material-symbols-outlined">call</span>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">Teléfono</p>
+                                <a href="tel:+34971000000"
+                                    class="text-lg font-bold text-slate-900 dark:text-white hover:text-primary">971 000
+                                    000</a>
+                            </div>
+                        </div>
+                        <div
+                            class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col gap-4">
+                            <div
+                                class="w-12 h-12 rounded-full bg-green-500/10 text-green-600 flex items-center justify-center">
+                                <span class="material-symbols-outlined">chat</span>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">WhatsApp</p>
+                                <a href="https://wa.me/34971000000" target="_blank" rel="noopener noreferrer"
+                                    class="text-lg font-bold text-slate-900 dark:text-white hover:text-primary">Chat
+                                    Directo 24h</a>
+                            </div>
+                        </div>
+                        <div
+                            class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col gap-4 sm:col-span-2">
+                            <div
+                                class="w-12 h-12 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+                                <span class="material-symbols-outlined">mail</span>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">Correo
+                                    Electrónico</p>
+                                <a href="mailto:calderas@websimes.com"
+                                    class="text-lg font-bold text-slate-900 dark:text-white hover:text-primary">calderas@websimes.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-primary/5 dark:bg-primary/10 p-8 rounded-xl border border-primary/20">
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4 flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary">schedule</span>
+                        Horario de Atención
+                    </h3>
+                    <ul class="space-y-3">
+                        <li class="flex justify-between items-center py-2 border-b border-primary/10">
+                            <span class="font-medium text-slate-600 dark:text-slate-300">Lunes a Viernes</span>
+                            <span class="font-bold text-slate-900 dark:text-white">8:00 - 19:00</span>
+                        </li>
+                        <li class="flex justify-between items-center py-2 border-b border-primary/10">
+                            <span class="font-medium text-slate-600 dark:text-slate-300">Sábados</span>
+                            <span class="font-bold text-slate-900 dark:text-white">9:00 - 14:00</span>
+                        </li>
+                        <li
+                            class="flex justify-between items-center py-2 bg-white dark:bg-slate-800 px-4 rounded-lg mt-4 shadow-sm">
+                            <span class="font-bold text-red-600 dark:text-red-400 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-base">emergency</span>
+                                Emergencias
+                            </span>
+                            <span class="font-bold text-red-600 dark:text-red-400">24 Horas / 365 días</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="bg-white dark:bg-slate-900 p-8 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-xl">
+                <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-6">Envíanos un Mensaje</h2>
+                <form class="space-y-4" action="https://formsubmit.co/calderas@websimes.com" method="POST">
+                    <!-- FormSubmit Configuration -->
+                    <input type="hidden" name="_subject" value="Nuevo mensaje desde el formulario de contacto">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Nombre
+                            completo</label>
+                        <input
+                            class="w-full bg-background-light dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg p-3 focus:ring-primary focus:border-primary"
+                            name="nombre" placeholder="Ej: Juan Pérez" type="text" required />
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label
+                                class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Teléfono</label>
+                            <input
+                                class="w-full bg-background-light dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg p-3 focus:ring-primary focus:border-primary"
+                                name="telefono" placeholder="+34 600 000 000" type="tel" required />
+                        </div>
+                        <div>
+                            <label
+                                class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Email</label>
+                            <input
+                                class="w-full bg-background-light dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg p-3 focus:ring-primary focus:border-primary"
+                                name="email" placeholder="tu@email.com" type="email" />
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Tipo de
+                            Servicio</label>
+                        <select
+                            class="w-full bg-background-light dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg p-3 focus:ring-primary focus:border-primary"
+                            name="tipo_servicio" aria-label="Tipo de Servicio" required>
+                            <option value="">Selecciona un servicio</option>
+                            <option>Reparación Urgente</option>
+                            <option>Mantenimiento Anual</option>
+                            <option>Nueva Instalación</option>
+                            <option>Presupuesto / Info</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label
+                            class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Mensaje</label>
+                        <textarea
+                            class="w-full bg-background-light dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg p-3 focus:ring-primary focus:border-primary"
+                            name="mensaje" placeholder="Describe brevemente lo que necesitas..." rows="4"
+                            required></textarea>
+                    </div>
+                    <button
+                        class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg transition-all flex items-center justify-center gap-2"
+                        type="submit">
+                        <span class="material-symbols-outlined">send</span>
+                        Enviar Solicitud
+                    </button>
+                    <p class="text-xs text-center text-slate-400 mt-4">Al enviar este formulario, aceptas nuestra
+                        política de privacidad.</p>
+                </form>
+            </div>
+        </div>
+        <section class="mb-20">
+            <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-6">Nuestra Ubicación</h2>
+            <div
+                class="relative w-full h-[450px] rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-sm bg-slate-200 dark:bg-slate-800">
+                <div class="absolute inset-0 bg-cover bg-center" data-alt="Mapa de la ciudad de Palma de Mallorca"
+                    data-location="Palma de Mallorca"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuArygD4iUnB3x9KXcBtneRKQtymI2Md4w-6pGBkk5710KSrqRIQIM0RuRwsPRoJTVPnDhYONsS85EhMkRuBqh_zkBPCYb4qGUU-HA27seUix8KcKVK14doFB3-8-VV0S6jpMzDINR8LO2Dp19HuedfwBTmr4_JEmylDTfaJdSYb-5KX4IifgcFI093J4NzxtgreqF-8ZzfJ5AgjTBg_a7ptQjHoPYM1jduAD_z4bhCEcUHSQoFYoaBqG0f65YyXbiT-kbOrxxwnJ4Q');">
+                    <div class="absolute inset-0 bg-primary/10"></div>
+                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+                        <div class="flex flex-col items-center">
+                            <div
+                                class="bg-primary text-white p-2 rounded-lg shadow-xl mb-1 flex items-center gap-2 whitespace-nowrap">
+                                <span class="font-bold text-sm">Calderas Palma HQ</span>
+                            </div>
+                            <div class="text-primary text-5xl">
+                                <span class="material-symbols-outlined"
+                                    style="font-size: 48px; font-variation-settings: 'FILL' 1;">location_on</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute bottom-6 left-6 flex flex-col gap-2">
+                    <button class="bg-white dark:bg-slate-900 p-2 rounded shadow-md text-slate-600 dark:text-slate-300">
+                        <span class="material-symbols-outlined block">add</span>
+                    </button>
+                    <button class="bg-white dark:bg-slate-900 p-2 rounded shadow-md text-slate-600 dark:text-slate-300">
+                        <span class="material-symbols-outlined block">remove</span>
+                    </button>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">
+                <a class="flex items-center justify-center gap-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 py-4 rounded-xl font-bold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors shadow-sm"
+                    href="#">
+                    <span class="material-symbols-outlined text-primary">directions</span>
+                    Cómo llegar (GPS)
+                </a>
+                <a class="flex items-center justify-center gap-3 bg-primary text-white py-4 rounded-xl font-bold hover:bg-primary/90 transition-all shadow-lg shadow-primary/20"
+                    href="tel:+34971000000">
+                    <span class="material-symbols-outlined">call</span>
+                    Llamar ahora
+                </a>
+            </div>
+        </section>
+        <section class="max-w-3xl mx-auto mb-20">
+            <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-8 text-center">Preguntas Frecuentes</h2>
+            <div class="space-y-4">
+                <details
+                    class="group bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm"
+                    open="">
+                    <summary class="flex items-center justify-between p-5 cursor-pointer list-none">
+                        <span class="font-bold text-slate-800 dark:text-slate-200">¿Atendéis en toda la isla de
+                            Mallorca?</span>
+                        <span
+                            class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                    </summary>
+                    <div class="px-5 pb-5 text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Sí, aunque nuestra sede principal está en Palma, desplazamos a nuestros técnicos a cualquier
+                        localidad de Mallorca para instalaciones y averías críticas.
+                    </div>
+                </details>
+                <details
+                    class="group bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
+                    <summary class="flex items-center justify-between p-5 cursor-pointer list-none">
+                        <span class="font-bold text-slate-800 dark:text-slate-200">¿Cuánto tardáis en una
+                            urgencia?</span>
+                        <span
+                            class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                    </summary>
+                    <div class="px-5 pb-5 text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Nuestro compromiso para casos de urgencia en Palma es de menos de 2 horas. Para el resto de la
+                        isla, el tiempo de respuesta varía según la ubicación, pero siempre atendemos el mismo día.
+                    </div>
+                </details>
+                <details
+                    class="group bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
+                    <summary class="flex items-center justify-between p-5 cursor-pointer list-none">
+                        <span class="font-bold text-slate-800 dark:text-slate-200">¿Dáis presupuesto sin
+                            compromiso?</span>
+                        <span
+                            class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                    </summary>
+                    <div class="px-5 pb-5 text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Por supuesto. Realizamos una valoración inicial de tu caldera y te proporcionamos un presupuesto
+                        cerrado y detallado antes de realizar cualquier intervención mayor.
+                    </div>
+                </details>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-white dark:bg-background-dark border-t border-[#e7edf4] dark:border-slate-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="col-span-1 md:col-span-2 space-y-4">
+                <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-primary text-2xl">local_fire_department</span>
+                    <span class="text-lg font-bold tracking-tight">CalderaExpert Palma</span>
+                </div>
+                <p class="text-sm text-[#49739c] dark:text-slate-400 max-w-sm">
+                    Líderes en servicios de calefacción en Mallorca. Calidad, rapidez y seguridad para tu hogar desde
+                    hace más de 15 años.
+                </p>
+                <div class="flex gap-4">
+                    <a class="text-[#49739c] hover:text-primary" href="#"><span
+                            class="material-symbols-outlined">social_leaderboard</span></a>
+                    <a class="text-[#49739c] hover:text-primary" href="#"><span
+                            class="material-symbols-outlined">share</span></a>
+                </div>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-bold">Servicios</h4>
+                <ul class="text-sm text-[#49739c] space-y-2">
+                    <li><a class="hover:text-primary" href="instalacion.html">Instalación de Calderas</a></li>
+                    <li><a class="hover:text-primary" href="reparacion.html">Servicio Técnico Urgente</a></li>
+                    <li><a class="hover:text-primary" href="#">Certificados de Gas</a></li>
+                    <li><a class="hover:text-primary" href="#">Aerotermia y Solar</a></li>
+                </ul>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-bold">Contacto</h4>
+                <ul class="text-sm text-[#49739c] space-y-2">
+                    <li class="flex items-center gap-2"><span
+                            class="material-symbols-outlined text-sm">location_on</span> Palma de Mallorca, CP 07001
+                    </li>
+                    <li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">phone</span> <a
+                            href="tel:+34971000000" class="hover:text-primary">971 000 000</a></li>
+                    <li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">mail</span> <a
+                            href="mailto:calderas@websimes.com" class="hover:text-primary">calderas@websimes.com</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div
+            class="max-w-7xl mx-auto px-4 mt-12 pt-8 border-t border-[#e7edf4] dark:border-slate-800 text-center text-xs text-[#49739c]">
+            © 2026 CalderaExpert Palma. Todos los derechos reservados. | <a class="hover:underline" href="#">Aviso
+                Legal</a> | <a class="hover:underline" href="#">Privacidad</a>
+        </div>
+    </footer>
+    <!-- Floating WhatsApp Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <a class="size-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform"
+            href="https://wa.me/34971000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <svg class="size-8" fill="currentColor" viewbox="0 0 24 24">
+                <path
+                    d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.284l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.768-5.764-5.768zm3.393 8.165c-.146.411-.724.752-1.001.8-.277.048-.62.083-1.841-.397-1.393-.548-2.288-1.956-2.358-2.049-.071-.093-.574-.761-.574-1.451 0-.69.362-1.03.493-1.171.13-.14.286-.175.381-.175s.19.001.274.005c.09.004.21-.034.329.254.122.296.421 1.026.457 1.098.036.072.06.155.012.253-.048.096-.072.155-.143.238-.072.083-.151.186-.216.248-.073.07-.15.146-.065.293.085.147.378.625.811 1.011.558.497 1.029.65 1.176.723.147.073.232.06.318-.04.086-.1.368-.429.467-.574.099-.146.198-.122.333-.072.135.05 1.802.85 1.838.868.036.018.06.027.143.167.083.14.083.811-.063 1.222z">
+                </path>
+            </svg>
+        </a>
+    </div>
+
+</body>
+
+</html>
